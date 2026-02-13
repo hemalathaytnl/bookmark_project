@@ -1,0 +1,6 @@
+
+{
+  "name": "Smart Bookmark App",
+  "description": "A high-performance bookmark manager with Google OAuth simulation, real-time tab synchronization, and AI-powered categorization using Gemini.",
+  "requestFramePermissions": []
+}
